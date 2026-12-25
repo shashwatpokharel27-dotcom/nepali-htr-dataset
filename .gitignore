@@ -1,0 +1,42 @@
+@'
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+
+# Datasets and generated images
+data/
+*.parquet
+*.onnx
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Model files
+models/
+
+# Third-party cloned repositories
+third_party/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+'@ | Set-Content .gitignore
